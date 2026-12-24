@@ -17,7 +17,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\src\GHLearning.HealthChecks.WebApi\GHLearning.HealthChecks.WebApi.csproj" />
+    <ProjectReference Include="..\..\src\GHLearning.HealthChecksSample.WebApi\GHLearning.HealthChecksSample.WebApi.csproj" />
   </ItemGroup>
 
 </Project>

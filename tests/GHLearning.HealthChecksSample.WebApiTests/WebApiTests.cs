@@ -2,13 +2,13 @@ using System.Net;
 using System.Net.Http.Json;
 using System.Reflection;
 using System.Text.Json;
-using GHLearning.HealthChecks.WebApi.Models;
+using GHLearning.HealthChecksSample.WebApi.Models;
 using Microsoft.AspNetCore.Mvc.Testing;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Diagnostics.HealthChecks;
 using MongoDB.Driver;
 
-namespace GHLearning.HealthChecks.WebApiTests;
+namespace GHLearning.HealthChecksSample.WebApiTests;
 
 public class WebApiTests
 {

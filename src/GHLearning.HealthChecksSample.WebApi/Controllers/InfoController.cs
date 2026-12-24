@@ -1,8 +1,8 @@
 using System.Reflection;
-using GHLearning.HealthChecks.WebApi.Models;
+using GHLearning.HealthChecksSample.WebApi.Models;
 using Microsoft.AspNetCore.Mvc;
 
-namespace GHLearning.HealthChecks.WebApi.Controllers;
+namespace GHLearning.HealthChecksSample.WebApi.Controllers;
 
 [Route("api/[controller]")]
 [ApiController]

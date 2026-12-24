@@ -1,6 +1,6 @@
-# ghlearning-healthchecks
+# ghlearning-healthchecks-sample
 
-[![.NET](https://github.com/gordon-hung/ghlearning-healthchecks/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-healthchecks/actions/workflows/dotnet.yml) [![codecov](https://codecov.io/github/gordon-hung/ghlearning-healthchecks/graph/badge.svg)](https://codecov.io/github/gordon-hung/ghlearning-healthchecks)
+[![.NET](https://github.com/gordon-hung/ghlearning-healthchecks-sample/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-healthchecks-sample/actions/workflows/dotnet.yml) [![codecov](https://codecov.io/github/gordon-hung/ghlearning-healthchecks-sample/graph/badge.svg)](https://codecov.io/github/gordon-hung/ghlearning-healthchecks-sample)
 
 [English](README.md) | **繁體中文**
 
@@ -46,7 +46,7 @@
 3. 透過 [user secrets](https://learn.microsoft.com/zh-tw/aspnet/core/security/app-secrets) 將相同的密碼提供給應用程式，這些內容儲存在儲存庫之外。
 
    ```bash
-   cd src/GHLearning.HealthChecks.WebApi
+   cd src/GHLearning.HealthChecksSample.WebApi
    dotnet user-secrets set "ConnectionStrings:postgres" "Server=localhost;Database=root;User Id=root;Password=<POSTGRES_PASSWORD>"
    dotnet user-secrets set "ConnectionStrings:mongodb" "mongodb://root:<MONGO_PASSWORD>@localhost:27017/?authSource=admin"
    dotnet user-secrets set "ConnectionStrings:redis" "localhost,password=<REDIS_PASSWORD>,abortConnect=false,connectTimeout=3000"
@@ -55,7 +55,7 @@
 4. 執行應用程式並開啟 `https://localhost:5001/healthui`。停掉任一容器即可看到對應的檢查失敗。
 
    ```bash
-   dotnet run --launch-profile GHLearning.HealthChecks.WebApi
+   dotnet run --launch-profile GHLearning.HealthChecksSample.WebApi
    ```
 
 沒有設定密碼時應用程式仍可啟動，三個資料庫檢查會回報 `Unhealthy`。

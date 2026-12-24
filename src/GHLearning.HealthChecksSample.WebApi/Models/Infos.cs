@@ -1,4 +1,4 @@
-namespace GHLearning.HealthChecks.WebApi.Models;
+namespace GHLearning.HealthChecksSample.WebApi.Models;
 
 public record Infos
 {

@@ -8,7 +8,7 @@ using Microsoft.Extensions.Diagnostics.HealthChecks;
 using Microsoft.Extensions.Hosting;
 using NSubstitute;
 
-namespace GHLearning.HealthChecks.WebApiTests;
+namespace GHLearning.HealthChecksSample.WebApiTests;
 
 /// <summary>
 /// Hosts the real startup pipeline in memory. The database checks are substituted, the external site is answered by a

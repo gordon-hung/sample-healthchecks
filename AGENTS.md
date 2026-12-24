@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **ghlearning-healthchecks**.
+Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **ghlearning-healthchecks-sample**.
 
 ## Read the README first
 
@@ -15,13 +15,13 @@ The README explains what this sample demonstrates, how it is organised and how t
 
 ## Repository facts
 
-- GitHub: `gordon-hung/ghlearning-healthchecks`
-- Solution: `GHLearning.HealthChecks.sln`
+- GitHub: `gordon-hung/ghlearning-healthchecks-sample`
+- Solution: `GHLearning.HealthChecksSample.sln`
 - Target framework: .NET 11 (`net11.0`), defined once in `Directory.Build.props` together with `ImplicitUsings` and `Nullable`. Do not add `<TargetFramework>` to individual project files.
 - Root namespace: `GHLearning.*`. Keep namespaces aligned with project and folder names.
 - Projects:
-  - `src/GHLearning.HealthChecks.WebApi/GHLearning.HealthChecks.WebApi.csproj` (web)
-  - `tests/GHLearning.HealthChecks.WebApiTests/GHLearning.HealthChecks.WebApiTests.csproj` (tests)
+  - `src/GHLearning.HealthChecksSample.WebApi/GHLearning.HealthChecksSample.WebApi.csproj` (web)
+  - `tests/GHLearning.HealthChecksSample.WebApiTests/GHLearning.HealthChecksSample.WebApiTests.csproj` (tests)
 
 ## Build and test
 
