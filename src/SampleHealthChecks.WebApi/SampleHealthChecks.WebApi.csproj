@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk.Web">
 
   <PropertyGroup>
-    <UserSecretsId>ghlearning-healthchecks-sample-webapi</UserSecretsId>
+    <UserSecretsId>sample-healthchecks-webapi</UserSecretsId>
   </PropertyGroup>
 
   <ItemGroup>

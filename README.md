@@ -1,6 +1,6 @@
-# ghlearning-healthchecks-sample
+# sample-healthchecks
 
-[![.NET](https://github.com/gordon-hung/ghlearning-healthchecks-sample/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-healthchecks-sample/actions/workflows/dotnet.yml) [![codecov](https://codecov.io/github/gordon-hung/ghlearning-healthchecks-sample/graph/badge.svg)](https://codecov.io/github/gordon-hung/ghlearning-healthchecks-sample)
+[![.NET](https://github.com/gordon-hung/sample-healthchecks/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-healthchecks/actions/workflows/dotnet.yml) [![codecov](https://codecov.io/github/gordon-hung/sample-healthchecks/graph/badge.svg)](https://codecov.io/github/gordon-hung/sample-healthchecks)
 
 **English** | [繁體中文](README.zh-TW.md)
 
@@ -46,7 +46,7 @@ Prerequisites: [.NET 11 SDK](https://dotnet.microsoft.com/download) and Docker.
 3. Give the app the same passwords through [user secrets](https://learn.microsoft.com/aspnet/core/security/app-secrets), which are stored outside the repository.
 
    ```bash
-   cd src/GHLearning.HealthChecksSample.WebApi
+   cd src/SampleHealthChecks.WebApi
    dotnet user-secrets set "ConnectionStrings:postgres" "Server=localhost;Database=root;User Id=root;Password=<POSTGRES_PASSWORD>"
    dotnet user-secrets set "ConnectionStrings:mongodb" "mongodb://root:<MONGO_PASSWORD>@localhost:27017/?authSource=admin"
    dotnet user-secrets set "ConnectionStrings:redis" "localhost,password=<REDIS_PASSWORD>,abortConnect=false,connectTimeout=3000"
@@ -55,7 +55,7 @@ Prerequisites: [.NET 11 SDK](https://dotnet.microsoft.com/download) and Docker.
 4. Run the app and open `https://localhost:5001/healthui`. Stop a container to see its check fail.
 
    ```bash
-   dotnet run --launch-profile GHLearning.HealthChecksSample.WebApi
+   dotnet run --launch-profile SampleHealthChecks.WebApi
    ```
 
 Without the passwords the app still starts, and the three database checks report `Unhealthy`.

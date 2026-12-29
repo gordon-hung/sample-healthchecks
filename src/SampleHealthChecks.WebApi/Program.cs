@@ -10,7 +10,7 @@ var builder = WebApplication.CreateBuilder(args);
 // Add services to the container.
 builder.Services.AddControllers();
 builder.Services.AddSwaggerGen(options =>
-    options.SwaggerDoc("v1", new OpenApiInfo { Title = "GHLearning.HealthChecksSample", Version = "v1" }));
+    options.SwaggerDoc("v1", new OpenApiInfo { Title = "SampleHealthChecks", Version = "v1" }));
 
 // One client for the whole app: the driver pools its connections.
 builder.Services.AddSingleton<IMongoClient>(_ => new MongoClient(GetConnectionString("mongodb")));
@@ -48,7 +48,7 @@ app.UseForwardedHeaders(new ForwardedHeadersOptions
 if (app.Environment.IsDevelopment())
 {
     app.UseSwagger();
-    app.UseSwaggerUI(options => options.SwaggerEndpoint("/swagger/v1/swagger.json", "GHLearning.HealthChecksSample v1"));
+    app.UseSwaggerUI(options => options.SwaggerEndpoint("/swagger/v1/swagger.json", "SampleHealthChecks v1"));
 }
 
 app.UseHttpsRedirection();
