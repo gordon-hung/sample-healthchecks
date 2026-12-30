@@ -1,6 +1,6 @@
 # sample-healthchecks
 
-[![.NET](https://github.com/gordon-hung/sample-healthchecks/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-healthchecks/actions/workflows/dotnet.yml) [![codecov](https://codecov.io/github/gordon-hung/sample-healthchecks/graph/badge.svg)](https://codecov.io/github/gordon-hung/sample-healthchecks)
+[![.NET](https://github.com/gordon-hung/sample-healthchecks/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-healthchecks/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-healthchecks) [![codecov](https://codecov.io/github/gordon-hung/sample-healthchecks/graph/badge.svg)](https://codecov.io/github/gordon-hung/sample-healthchecks)
 
 **English** | [繁體中文](README.zh-TW.md)
 
