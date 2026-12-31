@@ -70,7 +70,7 @@ app.MapHealthChecks("/health", new HealthCheckOptions
 
 app.MapHealthChecksUI(setup => setup.UIPath = "/healthui");
 
-app.Run();
+await app.RunAsync().ConfigureAwait(false);
 
 string GetConnectionString(string name)
     => builder.Configuration.GetConnectionString(name) ?? throw new InvalidOperationException($"Connection string '{name}' is missing.");
